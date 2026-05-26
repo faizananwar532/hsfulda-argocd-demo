@@ -1,6 +1,6 @@
 dependencies:
-- name: mysql
-  repository: https://charts.bitnami.com/bitnami
-  version: 12.2.2
-digest: sha256:5124bea06f38cea3d0f976da91c6ccdbb1d118282ff6347d51d44e09de682e50
-generated: "2025-07-05T17:57:02.419399623+02:00"
+- name: mariadb
+  repository: oci://registry-1.docker.io/cloudpirates
+  version: 0.16.4
+digest: sha256:571d1bcdc040142ebca29e8bea8adb1ee6ef4e2ccd09b16f4c51b7c3dbf133f5
+generated: "2026-05-26T14:10:03.059014926Z"

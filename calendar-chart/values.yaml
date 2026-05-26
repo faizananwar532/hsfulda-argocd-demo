@@ -50,18 +50,16 @@ autoscaling:
   maxReplicas: 5
   targetCPUUtilizationPercentage: 80
 
-# MySQL dependency configuration
-mysql:
+mariadb:
   # Use the Bitnami MySQL chart
   enabled: true
   # Initialize database with our SQL script
-  initdbScriptsConfigMap: "{{ .Release.Name }}-init-sql" 
+  initdbScriptsConfigMap: "{{ .Release.Name }}-init-sql"
   auth:
     rootPassword: rootpassword
     database: calendarDB
     username: calendaruser
     password: 12123434example
-  primary:
-    persistence:
-      enabled: false
-      size: 1Gi
+  persistence:
+    enabled: false
+    size: 1Gi

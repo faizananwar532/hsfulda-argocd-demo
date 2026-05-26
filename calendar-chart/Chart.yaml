@@ -11,6 +11,6 @@ maintainers:
   - name: Faizi
     email: faizi@example.com
 dependencies:
-  - name: mysql
-    version: "12.2.2"
-    repository: "https://charts.bitnami.com/bitnami" 
+  - name: mariadb
+    version: "0.16.4"
+    repository: "oci://registry-1.docker.io/cloudpirates" 
