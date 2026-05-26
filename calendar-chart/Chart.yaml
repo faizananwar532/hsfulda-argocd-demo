@@ -12,5 +12,5 @@ maintainers:
     email: faizi@example.com
 dependencies:
   - name: mariadb
-    version: "0.8.1"
+    version: "0.16.4"
     repository: "oci://registry-1.docker.io/cloudpirates" 
